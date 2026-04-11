@@ -20,7 +20,6 @@
 TEXT_COLUMN = 'reviews.text'
 # point this to the column containing the numerical ratings (1-5 scale)
 RATING_COLUMN = 'reviews.rating'</code></pre></div>
-<div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python"># --------------------------------</code></pre></div>
 <div class="explanation-text">Download required NLTK data packages.<div class="doc-links">Docs: <a href="https://www.nltk.org/api/nltk.html#nltk.download" target="_blank">nltk.download</a></div></div>
 <div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python">import pandas as pd
 import numpy as np
@@ -97,7 +96,6 @@ TARGET_COLUMN = 'label'
 # bounds for features to avoid out of memory exceptions and limit complexity
 NUM_TOPICS = 10
 MAX_FEATURES = 1000</code></pre></div>
-<div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python"># --------------------------------</code></pre></div>
 <div class="explanation-text">Encode categorical labels into integer class indices.<div class="doc-links">Docs: <a href="https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html" target="_blank">LabelEncoder</a></div></div>
 <div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python">import pandas as pd
 import numpy as np
@@ -189,7 +187,6 @@ VOCAB_SIZE = 10000
 EMBED_DIM = 128
 # padding percentile auto pads bounds so it perfectly captures the majority chunk of the dataset
 MAXLEN_PERCENTILE = 95</code></pre></div>
-<div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python"># --------------------------------</code></pre></div>
 <div class="explanation-text">Encode categorical labels into integer class indices.<div class="doc-links">Docs: <a href="https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html" target="_blank">LabelEncoder</a></div></div>
 <div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python">import pandas as pd
 import numpy as np
@@ -376,7 +373,6 @@ EMBED_DIM = 100
 FILTERS = 128
 KERNEL_SIZE = 5
 MAXLEN_PERCENTILE = 95</code></pre></div>
-<div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python"># --------------------------------</code></pre></div>
 <div class="explanation-text">Encode categorical labels into integer class indices.<div class="doc-links">Docs: <a href="https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html" target="_blank">LabelEncoder</a></div></div>
 <div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python">from tensorflow.keras.preprocessing.sequence import pad_sequences
 from tensorflow.keras.preprocessing.text import Tokenizer
@@ -448,7 +444,6 @@ LOCAL_DATASET_PATH = 'ner_data.json'
 MAXLEN_PERCENTILE = 95
 EMBED_DIM = 100
 LSTM_UNITS = 128</code></pre></div>
-<div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python"># --------------------------------</code></pre></div>
 <div class="explanation-text">Pad or truncate sequences to a uniform length.<div class="doc-links">Docs: <a href="https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/sequence/pad_sequences" target="_blank">pad_sequences</a></div></div>
 <div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python">import numpy as np
 import json
@@ -521,7 +516,6 @@ MAXLEN_SRC = 400
 MAXLEN_TGT = 100
 EMBED_DIM = 256
 LATENT_DIM = 300</code></pre></div>
-<div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python"># --------------------------------</code></pre></div>
 <div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python">import pandas as pd
 import tensorflow as tf
 import os
@@ -665,7 +659,6 @@ MAXLEN_SRC = 20
 MAXLEN_TGT = 20
 EMBED_DIM = 256
 LATENT_DIM = 300</code></pre></div>
-<div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python"># --------------------------------</code></pre></div>
 <div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python">import pandas as pd
 import numpy as np
 import tensorflow as tf
@@ -820,7 +813,6 @@ JSON_CORPUS_PATH = 'chitchat.json'
 VOCAB_SIZE = 15000
 LATENT_DIM = 256
 MAXLEN = 30</code></pre></div>
-<div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python"># --------------------------------</code></pre></div>
 <div class="code-container"><button class="copy-btn" onclick="copyText(this)">Copy</button><pre><code class="language-python">import json
 import os
 import tensorflow as tf
